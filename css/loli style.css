@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Caacupe+One&display=swap');
-
 body {
     background-color: #4a0e6b;
     padding: 20px;
@@ -8,19 +7,8 @@ body {
     min-height: 100vh;
     color: #fff;
 }
-.reg-main {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-}
-.reg-wrapper {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 30px;
-}
-
+.reg-main { max-width: 1200px; margin: 0 auto; padding: 20px; }
+.reg-wrapper { display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: 30px; }
 .reg-card {
     background-color: #cabbd5;
     border: 2px solid #351840;
@@ -31,27 +19,16 @@ body {
     box-sizing: border-box;
 }
 .reg-title {
-    color: #2b0f3a; /* Темный цвет текста для контраста на светлом фоне */
+    color: #2b0f3a;
     font-size: 24px;
     text-align: center;
     margin: 0 0 20px 0;
     padding-bottom: 10px;
-    border-bottom: 2px solid #6b5fc4; /* Аккуратная полоска снизу вместо фона */
+    border-bottom: 2px solid #6b5fc4;
 }
-.reg-form {
-    display: flex;
-    flex-direction: column;
-}
-
-.reg-form label {
-    display: block;
-    font-size: 16px;
-    color: #2b0f3a;
-    margin: 8px 0 4px 0;
-}
-.reg-form input,
-.reg-form select,
-.reg-form textarea {
+.reg-form { display: flex; flex-direction: column; }
+.reg-form label { display: block; font-size: 16px; color: #2b0f3a; margin: 8px 0 4px 0; }
+.reg-form input, .reg-form select, .reg-form textarea {
     padding: 12px;
     font-size: 14px;
     border-radius: 8px;
@@ -61,12 +38,14 @@ body {
     font-family: inherit;
     background-color: #fff;
     color: #2b0f3a;
+    transition: border-color 200ms ease, box-shadow 200ms ease;
 }
-.reg-form textarea {
-    height: 80px;
-    resize: vertical;
+.reg-form input:focus, .reg-form select:focus, .reg-form textarea:focus {
+    outline: none;
+    border-color: #6b5fc4;
+    box-shadow: 0 0 0 3px rgba(107, 95, 196, 0.3);
 }
-
+.reg-form textarea { height: 80px; resize: vertical; }
 .reg {
     font-size: 16px;
     border: none;
@@ -78,14 +57,13 @@ body {
     margin: 15px auto 0;
     width: 100%;
     cursor: pointer;
-    transition: background 0.2s;
     font-family: inherit;
+    transition: background-color 200ms ease, transform 150ms ease;
+    outline: none;
 }
-
-.reg:hover {
-    background-color: #8578e0;
-}
-
+.reg:hover, .reg:focus-visible { background-color: #8578e0; }
+.reg:focus-visible { outline: 3px solid #debc6e; outline-offset: 3px; }
+.reg:active { transform: scale(0.98); background-color: #5a4fa3; }
 .btn-back {
     background-color: #b0496a;
     border: 1px solid #ca2652;
@@ -98,17 +76,4 @@ body {
     width: fit-content;
     text-decoration: none;
     color: #fff;
-}
-.btn-back:hover {
-    background-color: #c85a78;
-}
-
-@media (max-width: 700px) {
-    .reg-wrapper {
-        flex-direction: column;
-        align-items: center;
-    }
-    .reg-card {
-        width: 100%;
-    }
 }
