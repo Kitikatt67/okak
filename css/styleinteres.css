@@ -42,10 +42,10 @@ p { color: #fff; }
     outline: none;
 }
 @media (hover: hover) {
-    .menu a:hover { color: #debc6e; border-color: #debc6e; }
+    .menu a:hover { color: #ffffff; border-color: #000000; }
 }
-.menu a:active { color: #debc6e; border-color: #debc6e; transform: scale(0.95); }
-.menu a:focus-visible { color: #debc6e; border-color: #debc6e; outline: 3px solid #debc6e; outline-offset: 3px; }
+.menu a:active { color: #ffffff; border-color: #6f8be7; transform: scale(0.95); }
+.menu a:focus-visible { color: #ffffff; border-color: #776ede; outline: 3px solid #ffffff; outline-offset: 3px; }
 
 .main { display: flex; flex-direction: column; gap: 30px; }
 .intro { padding: 25px; background: rgba(133, 64, 167, 0.6); border-radius: 20px; }
@@ -66,12 +66,12 @@ p { color: #fff; }
 }
 @media (hover: hover) {
     .interest:hover {
-        border-color: #debc6e; 
+        border-color: #ffffff; 
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); 
     }
 }
 .interest:active {
-    border-color: #debc6e;
+    border-color: #ffffff;
     transform: scale(0.98);
 }
 
@@ -93,7 +93,7 @@ p { color: #fff; }
 }
 @media (hover: hover) {
     .gallery figure:hover {
-        border-color: #debc6e;
+        border-color: #fefefe;
         box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
     }
 }

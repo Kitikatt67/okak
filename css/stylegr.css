@@ -14,7 +14,7 @@ body { font-family: Arial, sans-serif; background-color: #f4f6f8; color: #333; p
     outline: none;
 }
 @media (hover: hover) {
-    .menu a:hover { color: #b0496a; border-color: #b0496a; }
+    .menu a:hover { color: #9c9341; border-color: #5c8a3c; }
 }
 .menu a:active { color: #b0496a; border-color: #b0496a; transform: scale(0.95); }
 .menu a:focus-visible { color: #b0496a; border-color: #b0496a; outline: 3px solid #b0496a; outline-offset: 3px; }

@@ -90,18 +90,18 @@ body {
 @media (hover: hover) {
     .reg:hover {
         background-color: #8578e0;
-        border-color: #debc6e;
+        border-color: #ffffff;
     }
 }
 .reg:active {
     background-color: #5a4fa3;
-    border-color: #debc6e;
+    border-color: #ffffff;
     transform: scale(0.98);
 }
 .reg:focus-visible {
     background-color: #8578e0;
-    border-color: #debc6e;
-    outline: 3px solid #debc6e;
+    border-color: #ffffff;
+    outline: 3px solid #000000;
     outline-offset: 3px;
 }
 .btn-back {
