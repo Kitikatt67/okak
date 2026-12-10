@@ -19,6 +19,7 @@ body {
     flex-wrap: wrap;
     gap: 30px;
 }
+
 .reg-card {
     background-color: #cabbd5;
     border: 2px solid #351840;
