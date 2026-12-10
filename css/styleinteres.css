@@ -71,7 +71,6 @@ p { color: #fff; }
 .interest h3 { margin: 5px 0; color: #fff; }
 .interest p { margin: 0; font-size: 14px; color: #fff; }
 
-/* Меню с подчеркиванием */
 .menu { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
 .menu a {
     text-decoration: none; 

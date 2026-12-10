@@ -18,7 +18,6 @@ p { color: #fff; }
     border-radius: 20px;
     margin: 20px 0;
     text-align: center;
-    /* Имя, длительность 500мс, плавность, фиксация в конце (both) */
     animation: appear 500ms ease-out both; 
 }
 .site-header h1 { margin: 0 0 10px 0; font-size: 26px; }
